@@ -173,6 +173,16 @@ dl.entries dd {
 /* ---------- Small screens ---------- */
 
 @media (max-width: 700px) {
+  /* Centred header and menu */
+  #header {
+    text-align: center;
+  }
+
+  #nav ul {
+    justify-content: center;
+    gap: 8px 24px;
+  }
+
   .home-main p {
     text-align: left;
   }
