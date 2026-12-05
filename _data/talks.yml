@@ -228,13 +228,13 @@ local:
 
   - date: "10.2021"
     title: "Return of the alley cats: 10 minutes of magnitude"
-    slides: "CLL/CLL19_EmilyRoff.pdf"
+    slides: "slides/CLL19_EmilyRoff.pdf"
     event: "The Categorical Late Lunch"
     place: "Edinburgh"
 
   - date: "08.2021"
     title: "What is a hole in a locally metric category?"
-    slides: "CLL/CLL15_EmilyRoff.pdf"
+    slides: "slides/CLL15_EmilyRoff.pdf"
     event: "The Categorical Late Lunch"
     place: "Edinburgh"
 
