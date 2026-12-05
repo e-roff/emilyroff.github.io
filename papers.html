@@ -1,42 +1,37 @@
 ---
 title: Papers
 ---
-
-<h4>Publications</h4>
-<table class="list">
-  {% for p in site.data.papers.publications %}
+<h4>Preprints</h4>
+<table class="list papers">
+  {% for p in site.data.papers.preprints %}
   <tr>
-    <td class="c-num">[{{ p.num }}]</td>
     <td>{{ p.authors }}. {% if p.title_url %}<a href="{{ p.title_url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}<br>{{ p.ref }}</td>
   </tr>
   {% endfor %}
 </table>
 
-<h4>Preprints</h4>
-<table class="list">
-  {% for p in site.data.papers.preprints %}
+<h4>Publications</h4>
+<table class="list papers">
+  {% for p in site.data.papers.publications %}
   <tr>
-    <td class="c-num">[{{ p.num }}]</td>
     <td>{{ p.authors }}. {% if p.title_url %}<a href="{{ p.title_url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}<br>{{ p.ref }}</td>
   </tr>
   {% endfor %}
 </table>
 
 <h4>Thesis</h4>
-<table class="list">
+<table class="list papers">
   {% for p in site.data.papers.thesis %}
   <tr>
-    <td class="c-num">[{{ p.num }}]</td>
     <td>{{ p.authors }}. {% if p.title_url %}<a href="{{ p.title_url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %} {{ p.ref }}</td>
   </tr>
   {% endfor %}
 </table>
 
 <h4>Mathematics education</h4>
-<table class="list">
+<table class="list papers">
   {% for p in site.data.papers.education %}
   <tr>
-    <td class="c-num">&bull;</td>
     <td>{{ p.authors }}. {% if p.title_url %}<a href="{{ p.title_url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}<br>{{ p.ref }}</td>
   </tr>
   {% endfor %}
