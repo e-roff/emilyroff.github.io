@@ -29,32 +29,32 @@ preprints:
 publications:
   - authors: "Katsumasa, Roff and Yoshinaga"
     title: "Is magnitude &lsquo;generically continuous&rsquo; for finite metric spaces?"
-    ref: "<a href='https://arxiv.org/abs/2501.08745'>arXiv:2501.08745</a>; to appear in <b>Discrete Analysis</b>, 2026"
+    ref: "To appear in <b>Discrete Analysis</b>, 2026. Also at <a href='https://arxiv.org/abs/2501.08745'>arXiv:2501.08745</a>."
 
   - authors: "Roff and Yoshinaga"
     title: "The small-scale limit of magnitude and the one-point property."
     title_url: "https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/blms.70064"
-    ref: "<a href='https://arxiv.org/abs/2312.14497'>arXiv:2312.14497</a>; <b>Bulletin of the London Mathematical Society</b> 57(6):1841&ndash;1855, 2025"
+    ref: "<b>Bulletin of the London Mathematical Society</b> 57(6):1841&ndash;1855, 2025. Also at <a href='https://arxiv.org/abs/2312.14497'>arXiv:2312.14497</a>."
 
   - authors: "Hepworth and Roff"
     title: "The reachability homology of a directed graph."
     title_url: "https://academic.oup.com/imrn/article/2025/3/rnae280/7978245"
-    ref: "<a href='https://arxiv.org/abs/2312.01378'>arXiv:2312.01378</a>; <b>International Mathematics Research Notices</b> 2025(3):1&ndash;18, 2025"
+    ref: "<b>International Mathematics Research Notices</b> 2025(3):1&ndash;18, 2025. Also at <a href='https://arxiv.org/abs/2312.01378'>arXiv:2312.01378</a>."
 
   - authors: "Roff"
     title: "Iterated magnitude homology."
     title_url: "https://www.sciencedirect.com/science/article/pii/S0001870825001082"
-    ref: "<a href='https://arxiv.org/abs/2309.00577'>arXiv:2309.00577</a>; <b>Advances in Mathematics</b> 468(2025):110210, 2025"
+    ref: "<b>Advances in Mathematics</b> 468(2025):110210, 2025. Also at <a href='https://arxiv.org/abs/2309.00577'>arXiv:2309.00577</a>."
 
   - authors: "Roff"
     title: "Magnitude, homology, and the Whitney twist."
     title_url: "https://dx.doi.org/10.4310/HHA.2024.v26.n1.a7"
-    ref: "<a href='https://arxiv.org/abs/2211.02520'>arXiv:2211.02520</a>; <b>Homology, Homotopy and Applications</b> 26(1):105&ndash;130, 2024"
+    ref: "<b>Homology, Homotopy and Applications</b> 26(1):105&ndash;130, 2024. Also at <a href='https://arxiv.org/abs/2211.02520'>arXiv:2211.02520</a>."
 
   - authors: "Leinster and Roff"
     title: "The maximum entropy of a metric space."
     title_url: "https://academic.oup.com/qjmath/article/72/4/1271/6141851"
-    ref: "<a href='https://arxiv.org/abs/1908.11184'>arXiv:1908.11184</a>; <b>The Quarterly Journal of Mathematics</b> 72(4):1271&ndash;1309, 2021"
+    ref: "<b>The Quarterly Journal of Mathematics</b> 72(4):1271&ndash;1309, 2021. Also at <a href='https://arxiv.org/abs/1908.11184'>arXiv:1908.11184</a>."
 
 thesis:
   - authors: "Roff"
