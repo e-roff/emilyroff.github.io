@@ -218,6 +218,10 @@ dl.entries dd {
     border-bottom: 1px solid #e5ece5;
   }
 
+  table.stack tr:last-child {
+    border-bottom: none;
+  }
+
   table.stack td {
     padding: 1px 5px;
   }
