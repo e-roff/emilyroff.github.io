@@ -148,6 +148,10 @@ table.list td {
 .c-event { width: 30%; }
 .c-place { width: 12.5%; }
 .c-num   { width: 2.5em; }
+
+table.papers td {
+  padding: 6px 5px;
+}
 .c-when  { width: 21%; }
 
 .forthcoming {
