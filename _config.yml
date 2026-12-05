@@ -5,6 +5,8 @@ baseurl: ""
 # Number of news items shown on the home page
 news_items: 5
 
+description: "Emily Roff is a research fellow in mathematics at the University of Edinburgh, working on magnitude, magnitude homology and discrete homotopy theory."
+
 exclude:
   - README.md
 
