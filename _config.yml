@@ -3,7 +3,7 @@ url: "https://emilyroff.github.io"
 baseurl: ""
 
 # Number of news items shown on the home page
-news_items: 6
+news_items: 5
 
 exclude:
   - README.md
