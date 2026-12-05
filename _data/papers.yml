@@ -1,79 +1,66 @@
 # Papers list. Newest first within each section.
 # Fields:
-#   num        number shown in brackets (the thesis note refers to these)
 #   authors    as they should appear
 #   title      paper title
 #   title_url  (optional) link on the title, e.g. the journal version
 #   ref        second line; HTML allowed (use single quotes inside it)
 
 preprints:
-  - num: 12
-    authors: "Benjamin, Jiang, Veenvliet, Roff and Harrington"
+  - authors: "Benjamin, Jiang, Veenvliet, Roff and Harrington"
     title: "Diversity in transcriptomics without cell types."
     ref: "<a href='https://doi.org/10.1101/2026.07.13.735796'>bioRxiv:2026.07.13.735796</a>, 2026"
 
-  - num: 11
-    authors: "Roff and Willerton"
+  - authors: "Roff and Willerton"
     title: "The microscopic weighting on a metric space."
     ref: "<a href='https://arxiv.org/abs/2607.05349'>arXiv:2607.05349</a>, 2026"
 
-  - num: 10
-    authors: "Livernet, Roff and Whitehouse"
+  - authors: "Livernet, Roff and Whitehouse"
     title: "Homotopy theories via the magnitude-path spectral sequence."
     ref: "<a href='https://arxiv.org/abs/2606.09747'>arXiv:2606.09747</a>, 2026"
 
-  - num: 9
-    authors: "Motamed, Otter and Roff"
+  - authors: "Motamed, Otter and Roff"
     title: "Coalgebraic analysis of social systems."
     ref: "<a href='https://arxiv.org/abs/2602.23211'>arXiv:2602.23211</a>, 2026"
 
-  - num: 8
-    authors: "Hepworth and Roff"
+  - authors: "Hepworth and Roff"
     title: "Bigraded path homology and the magnitude-path spectral sequence."
     ref: "<a href='https://arxiv.org/abs/2404.06689'>arXiv:2404.06689</a>, 2024"
 
 publications:
-  - num: 7
-    authors: "Katsumasa, Roff and Yoshinaga"
+  - authors: "Katsumasa, Roff and Yoshinaga"
     title: "Is magnitude &lsquo;generically continuous&rsquo; for finite metric spaces?"
     ref: "<a href='https://arxiv.org/abs/2501.08745'>arXiv:2501.08745</a>; to appear in <b>Discrete Analysis</b>, 2026"
 
-  - num: 6
-    authors: "Roff and Yoshinaga"
+  - authors: "Roff and Yoshinaga"
     title: "The small-scale limit of magnitude and the one-point property."
     title_url: "https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/blms.70064"
     ref: "<a href='https://arxiv.org/abs/2312.14497'>arXiv:2312.14497</a>; <b>Bulletin of the London Mathematical Society</b> 57(6):1841&ndash;1855, 2025"
 
-  - num: 5
-    authors: "Hepworth and Roff"
+  - authors: "Hepworth and Roff"
     title: "The reachability homology of a directed graph."
     title_url: "https://academic.oup.com/imrn/article/2025/3/rnae280/7978245"
     ref: "<a href='https://arxiv.org/abs/2312.01378'>arXiv:2312.01378</a>; <b>International Mathematics Research Notices</b> 2025(3):1&ndash;18, 2025"
 
-  - num: 4
-    authors: "Roff"
+  - authors: "Roff"
     title: "Iterated magnitude homology."
     title_url: "https://www.sciencedirect.com/science/article/pii/S0001870825001082"
     ref: "<a href='https://arxiv.org/abs/2309.00577'>arXiv:2309.00577</a>; <b>Advances in Mathematics</b> 468(2025):110210, 2025"
 
-  - num: 3
-    authors: "Roff"
+  - authors: "Roff"
     title: "Magnitude, homology, and the Whitney twist."
     title_url: "https://dx.doi.org/10.4310/HHA.2024.v26.n1.a7"
     ref: "<a href='https://arxiv.org/abs/2211.02520'>arXiv:2211.02520</a>; <b>Homology, Homotopy and Applications</b> 26(1):105&ndash;130, 2024"
 
-  - num: 2
-    authors: "Leinster and Roff"
+  - authors: "Leinster and Roff"
     title: "The maximum entropy of a metric space."
     title_url: "https://academic.oup.com/qjmath/article/72/4/1271/6141851"
     ref: "<a href='https://arxiv.org/abs/1908.11184'>arXiv:1908.11184</a>; <b>The Quarterly Journal of Mathematics</b> 72(4):1271&ndash;1309, 2021"
 
 thesis:
-  - num: 1
-    authors: "Roff"
+  - authors: "Roff"
     title: "The size and shape of things: magnitude, diversity, homology."
     title_url: "https://era.ed.ac.uk/handle/1842/39543"
-    ref: "PhD thesis, University of Edinburgh, 2022<br>This contains all of the material in [2], most of [3] and some of [4], plus a chapter discussing alternative ways to extend magnitude homology from finite to infinite metric spaces."
+    ref: "PhD thesis, University of Edinburgh, 2022<br>This contains all of the material in &lsquo;The maximum entropy of a metric space&rsquo;, most of &lsquo;Magnitude, homology, and the Whitney twist&rsquo; and some of &lsquo;Iterated magnitude homology&rsquo;, plus a chapter discussing alternative ways to extend magnitude homology from finite to infinite metric spaces."
 
 education:
   - authors: "Kinnear, Iannone and Roff"
