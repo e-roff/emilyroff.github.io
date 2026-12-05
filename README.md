@@ -22,7 +22,8 @@ Copy these from the old site into this folder, keeping the same names and paths:
   Mark future talks `forthcoming: true` and remove that line once given.
 - **Papers:** edit `_data/papers.yml`. Move an entry from `preprints` to
   `publications` when it is accepted.
-- **News:** edit `news.html`.
+- **News:** add an entry at the top of `_data/news.yml`. The home page shows the
+  newest few; change `news_items` in `_config.yml` to show more or fewer.
 - **New CV:** upload the PDF and change the CV line in `_data/navigation.yml`.
 - **Navigation menu:** `_data/navigation.yml` (one place for all pages).
 - **Header, footer, page frame:** `_layouts/default.html`.
