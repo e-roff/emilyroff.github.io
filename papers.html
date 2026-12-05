@@ -1,9 +1,10 @@
 ---
 title: Papers
 ---
-<h4>Preprints</h4>
+
+<h4>Publications</h4>
 <table class="list">
-  {% for p in site.data.papers.preprints %}
+  {% for p in site.data.papers.publications %}
   <tr>
     <td class="c-num">[{{ p.num }}]</td>
     <td>{{ p.authors }}. {% if p.title_url %}<a href="{{ p.title_url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}<br>{{ p.ref }}</td>
@@ -11,9 +12,9 @@ title: Papers
   {% endfor %}
 </table>
 
-<h4>Publications</h4>
+<h4>Preprints</h4>
 <table class="list">
-  {% for p in site.data.papers.publications %}
+  {% for p in site.data.papers.preprints %}
   <tr>
     <td class="c-num">[{{ p.num }}]</td>
     <td>{{ p.authors }}. {% if p.title_url %}<a href="{{ p.title_url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}<br>{{ p.ref }}</td>
