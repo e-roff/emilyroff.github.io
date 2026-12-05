@@ -204,7 +204,7 @@ dl.entries dd {
   .home {
     flex-direction: column-reverse;
     align-items: center;
-    gap: 0;
+    gap: 24px;   /* space between photo and text on phones */
   }
 
   /* Stack the cells of each row instead of squeezing columns */
