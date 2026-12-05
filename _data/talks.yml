@@ -1,0 +1,264 @@
+# Talks list. Newest first within each section.
+# Fields:
+#   date         MM.YYYY (or YYYY if the month isn't fixed yet)
+#   title        talk title
+#   slides       (optional) path or URL; makes the title a link
+#   event        seminar / conference
+#   place        city or institution
+#   forthcoming  true for future talks (shown in italics); delete once given
+
+invited:
+  - date: "2027"
+    title: "Graph homologies (plenary lecture series)"
+    event: "Young Topologists Meeting"
+    place: "EPFL, Lausanne"
+    forthcoming: true
+
+  - date: "2027"
+    title: "[Title TBC]"
+    event: "Topology Seminar"
+    place: "Sheffield"
+    forthcoming: true
+
+  - date: "2026"
+    title: "Quantitative discrete homotopy theory via the MPSS"
+    event: "Geometry and Topology Seminar"
+    place: "Durham"
+
+  - date: "10.2026"
+    title: "Quantitative discrete homotopy theory via the MPSS"
+    event: "Rencontre 2026 de Topologie Alg&eacute;brique"
+    place: "Grenoble"
+
+  - date: "05.2026"
+    title: "Magnitude"
+    event: "Workshop on Rigidity, Algebraic Statistics and Topological Data Analysis"
+    place: "St Andrews"
+
+  - date: "11.2025"
+    title: "Magnitude: a survey, with questions"
+    event: "Analysis Seminar"
+    place: "Birmingham"
+
+  - date: "10.2025"
+    title: "Quantitative discrete homotopy theory"
+    event: "Geometry and Topology Seminar"
+    place: "Glasgow"
+
+  - date: "10.2025"
+    title: "What is the shape of a network?"
+    event: "Mathematical Colloquium"
+    place: "QU Belfast"
+
+  - date: "06.2025"
+    title: "Quantitative discrete homotopy theory"
+    event: "Topology InterCity Seminar"
+    place: "Utrecht/Nijmegen/Amsterdam"
+
+  - date: "06.2025"
+    title: "Quantitative discrete homotopy theory"
+    event: "Scottish Topology Seminar"
+    place: "Aberdeen"
+
+  - date: "12.2024"
+    title: "Homotopy by degrees, and the magnitude-path spectral sequence"
+    event: "Topology Seminar"
+    place: "G&ouml;ttingen"
+
+  - date: "11.2024"
+    title: "Homotopy by degrees, and the magnitude-path spectral sequence"
+    event: "Topology Seminar"
+    place: "EPFL, Lausanne"
+
+  - date: "11.2024"
+    title: "Bigraded path homology and the magnitude-path spectral sequence"
+    event: "AATRN Networks Seminar"
+    place: "Online"
+
+  - date: "10.2024"
+    title: "Homotopy by degrees, and the magnitude-path spectral sequence"
+    event: "Topology Seminar"
+    place: "Sheffield"
+
+  - date: "07.2024"
+    title: "Bigraded path homology and the magnitude-path spectral sequence"
+    slides: "slides/Palermo.pdf"
+    event: "Special Session on Discrete and Combinatorial Homotopy, AMS&ndash;UMI Joint Meeting"
+    place: "Palermo"
+
+  - date: "05.2024"
+    title: "Entropy, diversity and magnitude: a survey, with questions"
+    event: "Dynamical Systems Seminar"
+    place: "Kyoto"
+
+  - date: "04.2024"
+    title: "Bigraded path homology and the magnitude-path spectral sequence"
+    slides: "slides/ERoff_BIMSA.pdf"
+    event: "Topology Seminar"
+    place: "BIMSA, Beijing"
+
+  - date: "07.2023"
+    title: "What is the shape of a network?"
+    event: "SIAM Minisymposium on Magnitude"
+    place: "Eindhoven"
+
+  - date: "05.2023"
+    title: "Two talks"
+    event: "Beyond Finite Sets&mdash;Homotopy Theory and Combinatorics"
+    place: "Copenhagen"
+
+  - date: "01.2023"
+    title: "Magnitude homology of enriched groups"
+    event: "Topology Seminar"
+    place: "Aberdeen"
+
+  - date: "12.2022"
+    title: "What are higher-order roles in social systems?"
+    slides: "slides/SYCO10_slides.pdf"
+    event: "SYCO 10"
+    place: "Edinburgh"
+
+  - date: "04.2022"
+    title: "Magnitude homology, normed groups, and holes in the plane"
+    event: "Algebra, Geometry and Combinatorics Colloquium"
+    place: "TU Dresden"
+
+  - date: "06.2021"
+    title: "Magnitude homology and iterated enrichment"
+    event: "Postgraduate Forum"
+    place: "Lancaster"
+
+  - date: "05.2021"
+    title: "Magnitude homology of semidirect products and &ldquo;spheres&rdquo;"
+    event: "MiaowMiaow Bi/Double-Categorical Seminar"
+    place: "Sheffield"
+
+  - date: "11.2020"
+    title: "Maximum entropy, uniform measure"
+    slides: "slides/MLatCL_Cam_slides.pdf"
+    event: "ML@CL Machine Learning Seminar"
+    place: "Cambridge"
+
+  - date: "06.2020"
+    title: "Magnitude homology, from scratch"
+    event: "Pure Postgraduate Seminar"
+    place: "Southampton"
+
+  - date: "12.2019"
+    title: "Diversity and magnitude"
+    event: "LMS Applied Algebra and Geometry Research Network"
+    place: "Oxford"
+
+  - date: "04.2019"
+    title: "The magnitude and diversity of a metric space"
+    event: "TopApp Workshop"
+    place: "IST Austria"
+
+contributed:
+  - date: "09.2026"
+    title: "Homotopy theories via the MPSS"
+    event: "Homology and Homotopy in the World of Graphs"
+    place: "EPFL, Lausanne"
+
+  - date: "08.2024"
+    title: "The bigraded path homology of a directed graph (poster)"
+    event: "SPIRES 2024"
+    place: "Oxford"
+
+  - date: "06.2024"
+    title: "Reachability homology and the magnitude-path spectral sequence"
+    slides: "slides/ERoff_CT2024.pdf"
+    event: "Category Theory 2024"
+    place: "Santiago de Compostela"
+
+  - date: "12.2023"
+    title: "Iterated magnitude homology"
+    slides: "slides/Roff_Mag23_slides.pdf"
+    event: "Magnitude 2023"
+    place: "Osaka"
+
+  - date: "05.2022"
+    title: "Magnitude homology in Euclidean space"
+    event: "PSSL 106"
+    place: "Brno"
+
+  - date: "08.2021"
+    title: "Magnitude homology and iterated enrichment"
+    slides: "slides/CT2021_slides.pdf"
+    event: "Category Theory 20&rarr;21"
+    place: "Genova"
+
+  - date: "06.2021"
+    title: "Magnitude homology and iterated enrichment"
+    event: "Categories and Companions Symposium"
+    place: "Macquarie"
+
+  - date: "07.2019"
+    title: "The maximum diversity of a compact metric space"
+    event: "Magnitude 2019"
+    place: "Edinburgh"
+
+local:
+  - date: "01.2026"
+    title: "Coalgebraic analysis of social systems"
+    event: "Category Theory Seminar"
+    place: "Edinburgh"
+
+  - date: "01.2025"
+    title: "Homotopy by degrees and the magnitude-path spectral sequence"
+    event: "The Maxwell Institute Structure and Symmetry Day"
+    place: "Edinburgh"
+
+  - date: "07.2024"
+    title: "Entropy, diversity and magnitude"
+    slides: "CountMeIn.pdf"
+    event: "Count Me In Colloquium (for undergraduates)"
+    place: "Edinburgh"
+
+  - date: "11.2023"
+    title: "Reachability homology and the magnitude-path spectral sequence"
+    event: "Topology Seminar"
+    place: "Osaka"
+
+  - date: "02.2023"
+    title: "Magnitude, diversity, homology. A survey, with questions"
+    slides: "slides/Ed_Analysis_slides.pdf"
+    event: "Analysis Seminar"
+    place: "Edinburgh"
+
+  - date: "10.2021"
+    title: "Return of the alley cats: 10 minutes of magnitude"
+    slides: "CLL/CLL19_EmilyRoff.pdf"
+    event: "The Categorical Late Lunch"
+    place: "Edinburgh"
+
+  - date: "08.2021"
+    title: "What is a hole in a locally metric category?"
+    slides: "CLL/CLL15_EmilyRoff.pdf"
+    event: "The Categorical Late Lunch"
+    place: "Edinburgh"
+
+  - date: "11.2019"
+    title: "Hochschild homology for enriched categories"
+    event: "Hodge Club"
+    place: "Edinburgh"
+
+  - date: "04.2019"
+    title: "The magnitude of an enriched category"
+    event: "GEARS Seminar"
+    place: "Edinburgh"
+
+  - date: "03.2019"
+    title: "Diversity: developments in the biology of mathematics"
+    event: "Hodge Club"
+    place: "Edinburgh"
+
+  - date: "01.2019"
+    title: "Building complexes from point clouds"
+    event: "Persistent Homology Working Seminar"
+    place: "Edinburgh"
+
+  - date: "03.2018"
+    title: "Commutative monads"
+    event: "Part III Seminar"
+    place: "Cambridge"

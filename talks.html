@@ -1,0 +1,40 @@
+---
+title: Talks
+---
+<p>Some titles link to slides. Talks in italics are forthcoming.</p>
+
+<h4>Invited talks</h4>
+<table class="list stack">
+  {% for t in site.data.talks.invited %}
+  <tr{% if t.forthcoming %} class="forthcoming"{% endif %}>
+    <td class="c-date">{{ t.date }}</td>
+    <td class="c-title">{% if t.slides %}<a href="{{ t.slides }}">{{ t.title }}</a>{% else %}{{ t.title }}{% endif %}</td>
+    <td class="c-event">{{ t.event }}</td>
+    <td class="c-place">{{ t.place }}</td>
+  </tr>
+  {% endfor %}
+</table>
+
+<h4>Contributed talks</h4>
+<table class="list stack">
+  {% for t in site.data.talks.contributed %}
+  <tr{% if t.forthcoming %} class="forthcoming"{% endif %}>
+    <td class="c-date">{{ t.date }}</td>
+    <td class="c-title">{% if t.slides %}<a href="{{ t.slides }}">{{ t.title }}</a>{% else %}{{ t.title }}{% endif %}</td>
+    <td class="c-event">{{ t.event }}</td>
+    <td class="c-place">{{ t.place }}</td>
+  </tr>
+  {% endfor %}
+</table>
+
+<h4>Local seminar talks</h4>
+<table class="list stack">
+  {% for t in site.data.talks.local %}
+  <tr{% if t.forthcoming %} class="forthcoming"{% endif %}>
+    <td class="c-date">{{ t.date }}</td>
+    <td class="c-title">{% if t.slides %}<a href="{{ t.slides }}">{{ t.title }}</a>{% else %}{{ t.title }}{% endif %}</td>
+    <td class="c-event">{{ t.event }}</td>
+    <td class="c-place">{{ t.place }}</td>
+  </tr>
+  {% endfor %}
+</table>

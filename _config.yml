@@ -1,0 +1,12 @@
+title: Emily Roff
+url: "https://emilyroff.github.io"
+baseurl: ""
+
+exclude:
+  - README.md
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

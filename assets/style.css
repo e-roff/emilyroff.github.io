@@ -1,0 +1,205 @@
+/* ---------- Base ---------- */
+
+body {
+  margin: 0;
+  background-color: #ffffff;
+  color: #000000;
+  font-family: "Nunito Sans", sans-serif;
+  font-weight: 300;
+  line-height: 1.45;
+}
+
+b, strong, h1, h2, h3, h4 {
+  font-weight: 700;
+}
+
+a {
+  color: #004d00;
+  text-decoration: none;
+}
+
+a.file {
+  color: #c65656;
+}
+
+hr {
+  border: 0;
+  height: 1px;
+  background-color: #004d00;
+}
+
+/* ---------- Page frame ---------- */
+
+#container {
+  max-width: 870px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+#header {
+  padding-top: 10px;
+  color: #004d00;
+}
+
+#footer {
+  clear: both;
+  font-size: 12px;
+  padding: 10px 0;
+}
+
+#footer .footnote {
+  float: right;
+  margin-left: 1em;
+}
+
+/* ---------- Navigation ---------- */
+
+#nav ul {
+  list-style-type: none;
+  margin: 0 0 10px 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 36px;
+}
+
+a.header,
+a.headerselected {
+  color: #004d00;
+  font-weight: 700;
+}
+
+a.headerselected {
+  text-decoration-line: underline;
+}
+
+/* Animated underline on hover */
+.underline {
+  display: inline;
+  position: relative;
+  overflow: hidden;
+}
+
+.underline:after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: 0;
+  width: 0;
+  bottom: 0;
+  background: #004d00;
+  height: 1px;
+  transition: width 0.2s ease-out;
+}
+
+.underline:hover:after,
+.underline:focus:after,
+.underline:active:after {
+  left: 0;
+  right: auto;
+  width: 100%;
+}
+
+/* ---------- Home page ---------- */
+
+.home {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.home-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.home-main p {
+  text-align: justify;
+}
+
+#myphoto {
+  flex: none;
+  margin-top: 16px;
+  padding: 10px;
+  border: 1px solid #004d00;
+}
+
+#myphoto img {
+  display: block;
+  height: 200px;
+  width: auto;
+}
+
+/* ---------- Lists of papers, talks, teaching, news ---------- */
+
+table.list {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table.list td {
+  padding: 5px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.c-date  { width: 12.5%; white-space: nowrap; }
+.c-title { width: 45%; }
+.c-event { width: 30%; }
+.c-place { width: 12.5%; }
+.c-num   { width: 2.5em; }
+.c-when  { width: 21%; }
+
+.forthcoming {
+  font-style: italic;
+}
+
+ul.plain {
+  padding-left: 1.2em;
+}
+
+/* Entries with a right-aligned date (Conversations page) */
+dl.entries dt {
+  display: flex;
+  justify-content: space-between;
+  gap: 1em;
+  margin-top: 0.6em;
+}
+
+dl.entries dd {
+  margin-left: 1.2em;
+}
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 700px) {
+  .home-main p {
+    text-align: left;
+  }
+
+  .home {
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 0;
+  }
+
+  /* Stack the cells of each row instead of squeezing columns */
+  table.stack, table.stack tbody, table.stack tr, table.stack td {
+    display: block;
+    width: auto;
+  }
+
+  table.stack tr {
+    padding: 6px 0;
+    border-bottom: 1px solid #e5ece5;
+  }
+
+  table.stack td {
+    padding: 1px 5px;
+  }
+
+  table.stack td.c-date {
+    font-size: 0.9em;
+    color: #004d00;
+  }
+}
