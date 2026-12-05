@@ -6,7 +6,7 @@
 #   text   HTML allowed; write links as <a href='...'>...</a> (single quotes)
 
 - date: "01.2027"
-  text: "On 8th January 2027, Francesco Fournier-Facio and I are hosting the <a href='https://icms.ac.uk/activities/workshop/ecforum-on-maths-and-ai/'>Early-Career Forum on Mathematics and AI</a> at the Edinburgh Futures Institute, supported by ICMS. If you are an ECR in mathematics in the UK, please consider attending. Your contributions will feed into ICMS's 9-month <a href='https://icms.ac.uk/500k-for-community-engagement-and-training-on-ai-in-mathematics/'>community engagement programme</a> on AI in mathematics."
+  text: "On 8th January 2027, Francesco Fournier-Facio and I are hosting the <b><a href='https://icms.ac.uk/activities/workshop/ecforum-on-maths-and-ai/'>Early-Career Forum on Mathematics and AI</a></b> at the Edinburgh Futures Institute, supported by ICMS. If you are an ECR in mathematics in the UK, please consider attending. Your contributions will feed into ICMS's 9-month <a href='https://icms.ac.uk/500k-for-community-engagement-and-training-on-ai-in-mathematics/'>community engagement programme</a> on AI in mathematics."
 
 - date: "12.2026"
   text: "I will be joining Kevin Buzzard, Francesco Fournier-Facio and Lotte Hollands for a panel discussion on <i>AI, Computer Science and Maths in the Future</i> at the December 15th meeting of the <a href='https://www.ems.ac.uk/'>Edinburgh Mathematical Society</a>, held at the National Robotarium, Heriot&ndash;Watt."
@@ -15,7 +15,7 @@
   text: "Leyi Jiang, Kate Benjamin, Jesse V. Veenvliet, Heather Harrington and I have just finished a new paper applying diversity (in the sense of <a href='https://academic.oup.com/qjmath/article/72/4/1271/6141851'>my paper with Leinster</a>) in spatial transcriptomics. Read it at <a href='https://www.biorxiv.org/content/10.64898/2026.07.13.735796v1.full'>bioRxiv doi: 10.64898/2026.07.13.735796</a>."
 
 - date: "07.2026"
-  text: "Simon Willerton and I have just uploaded a new preprint, introducing the <i>microscopic weighting</i>: the small-scale limit of the magnitude weighting on a metric space. Read it at <a href='https://arxiv.org/abs/2607.05349'>arXiv:2607.05349</a>."
+  text: "Simon Willerton and I have just uploaded a new preprint, in which we introduce and investigate the <i>microscopic weighting</i> on a metric space. Read it at <a href='https://arxiv.org/abs/2607.05349'>arXiv:2607.05349</a>."
 
 - date: "06.2026"
   text: "Muriel Livernet, Sarah Whitehouse and I have just uploaded a new preprint, exhibiting a tower of formal homotopy theories for generalized metric spaces, associated to the pages of the magnitude-path spectral sequence. Read it at <a href='https://arxiv.org/abs/2606.09747'>arXiv:2606.09747</a>."
