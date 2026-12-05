@@ -13,6 +13,11 @@ b, strong, h1, h2, h3, h4 {
   font-weight: 700;
 }
 
+/* Section headings above lists: a little less space below than the default */
+h4 {
+  margin-bottom: 0.7em;
+}
+
 a {
   color: #004d00;
   text-decoration: none;
