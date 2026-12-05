@@ -56,7 +56,7 @@ hr {
 
 #nav ul {
   list-style-type: none;
-  margin: 0 0 10px 0;
+  margin: 0 0 26px 0;   /* gap between menu and page content */
   padding: 0;
   display: flex;
   flex-wrap: wrap;
@@ -106,7 +106,6 @@ a.headerselected {
   display: flex;
   align-items: flex-start;
   gap: 40px;
-  margin-top: 1em;   /* same gap below the menu as other pages */
 }
 
 .home-main > :first-child {
@@ -140,6 +139,12 @@ a.headerselected {
 table.list {
   width: 100%;
   border-collapse: collapse;
+}
+
+/* A table at the very top of a page: offset its cell padding so the
+   first line of text sits at the same height as on other pages */
+#content > table.list:first-child {
+  margin-top: -5px;
 }
 
 table.list td {
