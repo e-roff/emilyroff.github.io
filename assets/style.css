@@ -121,6 +121,13 @@ a.headerselected {
   text-align: justify;
 }
 
+/* Section heading straight after a dividing line (e.g. News):
+   tighten the space above and below it */
+.home-main hr + h4 {
+  margin-top: 0.9em;
+  margin-bottom: 0.4em;
+}
+
 #myphoto {
   flex: none;
   margin-top: 0;
