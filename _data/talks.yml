@@ -8,19 +8,19 @@
 #   forthcoming  true for future talks (shown in italics); delete once given
 
 invited:
-  - date: "2027"
+  - date: "07.2027"
     title: "Graph homologies (plenary lecture series)"
     event: "Young Topologists Meeting"
     place: "EPFL, Lausanne"
     forthcoming: true
 
-  - date: "2027"
+  - date: "03.2027"
     title: "[Title TBC]"
     event: "Topology Seminar"
     place: "Sheffield"
     forthcoming: true
 
-  - date: "2026"
+  - date: "11.2026"
     title: "Quantitative discrete homotopy theory via the MPSS"
     event: "Geometry and Topology Seminar"
     place: "Durham"
